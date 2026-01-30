@@ -158,7 +158,10 @@ app.get('/file/:id', (req, res) => {
    })
 })
 
+app.get('/test', (req, res) => {
+   res.json({test: 'test'})
+})
 
-app.listen(process.env.PORT, () => {
+app.listen(process.env.PORT || 3000, () => {
    console.log(`Сервер запущен на порту: ${process.env.PORT}`);
 })
